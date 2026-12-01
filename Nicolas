@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+          <title>Portalio</title>
+</head>
+<body>
+
+<img src="project.jpg" width="200" height="200">
+
+           <h1>Nicolas</h1>
+
+<p>Age: 21</p>
+<hr>
+
+           <h3>My Hobbies</h3>
+<ul>
+           <li>Playing online games</li>
+           <li>Watching movies</li>
+           <li>Listening to music</li>
+</ul>
+
+<h3>Login Form</h3>
+<form>
+            <label>Email:</label>
+            <input type="email" name="email" required autofocus>
+<br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+<br><br>
+
+<input type="submit" value="Login">
+</form>
+
+</body>
+</html>
